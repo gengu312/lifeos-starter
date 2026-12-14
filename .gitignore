@@ -1,0 +1,34 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Obsidian runtime UI state (keep vault portable across devices)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+.obsidian/cache
+
+# Heavy local artifacts, temporary HTML/posters, binary exports (keep Git 99% plain-text)
+_artifacts/
+*.zip
+*.tar.gz
+*.dmg
+*.pkg
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# Privacy & Raw Data Redlines (NEVER commit raw chat DBs, keys, or credentials)
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.env
+*.env.*
+*secret*
+*credential*
+*token*
